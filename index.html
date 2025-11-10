@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CrystalWash Auto Care</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h1>CrystalWash Auto Care</h1>
+      <p>Luxury Detailing. Precision Cleaning. Unmatched Shine.</p>
+      <button class="book-btn" onclick="scrollToServices()">Explore Services</button>
+    </div>
+  </header>
+
+  <section id="services">
+    <div class="vertical-layout">
+      <div class="service-block">
+        <img src="assets/1.jpg" alt="Exterior Wash" />
+        <div class="service-text">
+          <h2>Exterior Perfection</h2>
+          <p>Our premium hand wash and wax restores your car’s showroom glow with deep attention to every curve and contour.</p>
+        </div>
+      </div>
+
+      <div class="service-block reverse">
+        <img src="assets/2.jpg" alt="Interior Detailing" />
+        <div class="service-text">
+          <h2>Interior Detailing</h2>
+          <p>We rejuvenate your car’s interior with gentle deep cleaning, leather care, and a refreshing finish that feels brand new.</p>
+        </div>
+      </div>
+
+      <div class="service-block">
+        <img src="assets/3.jpg" alt="Ceramic Coating" />
+        <div class="service-text">
+          <h2>Ceramic Coating</h2>
+          <p>Advanced nano-protection for unmatched shine and weather resistance. Water beads right off your paint like magic.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 CrystalWash Auto Care — Polished to Perfection</p>
+  </footer>
+
+  <script>
+    function scrollToServices() {
+      document.querySelector('#services').scrollIntoView({
+        behavior: 'smooth'
+      });
+    }
+  </script>
+</body>
+</html>
